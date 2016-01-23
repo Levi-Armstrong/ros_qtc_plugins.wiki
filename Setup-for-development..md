@@ -22,7 +22,7 @@ QTC_BUILD = /home/username/qtc_source/qt-creator-build
 ```
 
 ## Step 4 - Build Plugin.
-Recommend opening the .pro file in qt creator, do not use the version built from source. The version built from source is for testing the plugin not development.
+Recommend opening the this projects .pro file in qt creator, do not use the version built from source. The version built from source is for testing the plugin not development.
 
 ## Step 5 - Testing Plugin.
 Now you should be able to navigate to the source build of Qt Creator and launch the development version. To verify that the plugin exist, goto File>New File or Project>Projects>Import Project>Import ROS Workspace. If the Import ROS Workspace is present then everything built correctly and is ready for development and testing.
