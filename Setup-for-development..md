@@ -17,8 +17,8 @@ qmake -r ../qt-creator/qtcreator.pro
 Update these [two line](https://github.com/Levi-Armstrong/ros_qtc_plugins/blob/master/project_manager/ros_project_manager.pro#L1-L2) with the correct paths located where the Qt Creator repository was cloned.
 
 ```
-QTC_SOURCE = ~/qtc_source/qt-creator
-QTC_BUILD = ~/qtc_source/qt-creator-build
+QTC_SOURCE = $$(HOME)/qtc_source/qt-creator
+QTC_BUILD = $$(HOME)/qtc_source/qt-creator-build
 ```
 
 ## Step 4 - Build Plugin.
