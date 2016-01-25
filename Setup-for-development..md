@@ -11,6 +11,7 @@ git clone https://github.com/qtproject/qt-creator.git
 mkdir qt-creator-build
 cd qt-creator-build
 qmake -r ../qt-creator/qtcreator.pro
+make -j6
 ```
 
 ## Step 3 - Update build file.
