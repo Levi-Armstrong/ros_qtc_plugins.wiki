@@ -10,6 +10,13 @@ sudo gedit /usr/lib/x86_64-linux-gnu/qt-default/qtchooser/default.conf
 ## Step 2 - Download Qt Creator source and build.
 First clone the Qt Creator repository and follow there build instruction, [Qt Creator Source](https://github.com/qtproject/qt-creator). Note: Recommended to perform out of source build.
 
+Install prerequisites
+```
+sudo apt-get install build-essential 
+sudo apt-get install libgl1-mesa-dev
+```
+
+Build Qt Creator from source
 ```
 mkdir ~/qtc_source
 cd ~/qtc_source
