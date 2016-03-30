@@ -1,6 +1,12 @@
 ## Step 1 - Download the latest version of Qt
 This [link](http://www.qt.io/download/) will take you through installing the latest version of Qt.
 
+After installation you need to tell qtchooser where to find this install. Replace the two lines in the file below with the location to the bin (~/QT/5.6/gcc_64/bin) lib (~/QT/5.6/gcc_64/lib).
+
+```
+sudo gedit /usr/lib/x86_64-linux-gnu/qt-default/qtchooser/default.conf 
+```
+
 ## Step 2 - Download Qt Creator source and build.
 First clone the Qt Creator repository and follow there build instruction, [Qt Creator Source](https://github.com/qtproject/qt-creator). Note: Recommended to perform out of source build.
 
