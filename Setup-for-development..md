@@ -14,11 +14,24 @@ Install prerequisites
 ```
 sudo apt-get install build-essential 
 sudo apt-get install libgl1-mesa-dev
+sudo apt-get install checkinstall
+```
+
+Install QTermWidget
+```
+mkdir ~/qtc_source
+cd ~/qtc_source
+git clone https://github.com/lxde/qtermwidget.git
+mkdir qtermwidget-build
+cd qtermwidget-build
+cmake ../qtermwidget
+make -j6
+LD_LIBRARY_PATH=/usr/local/lib/x86_64-linux-gnu
+sudo ldconfig
 ```
 
 Build Qt Creator from source
 ```
-mkdir ~/qtc_source
 cd ~/qtc_source
 git clone https://github.com/qtproject/qt-creator.git
 mkdir qt-creator-build
