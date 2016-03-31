@@ -26,7 +26,10 @@ mkdir qtermwidget-build
 cd qtermwidget-build
 cmake ../qtermwidget
 make -j6
-LD_LIBRARY_PATH=/usr/local/lib/x86_64-linux-gnu
+sudo touch /etc/mylibs.conf
+sudo echo /usr/local/lib >> /etc/mylibs.conf
+sudo echo /usr/local/lib/x86_64-linux-gnu >> /etc/mylibs.conf
+sudo echo include /etc/mylibs.conf >> /etc/ld.so.conf
 sudo ldconfig
 ```
 
