@@ -43,6 +43,25 @@ qmake -r ../qt-creator/qtcreator.pro
 make -j6
 ```
 
+Create Desktop Icon
+```
+sudo touch /usr/share/applications/Qt-Creator.desktop
+sudo gedit /usr/share/applications/Qt-Creator.desktop
+```
+Add text below to file
+
+```
+[Desktop Entry]
+Version=1.0
+Encoding=UTF-8
+Type=Application
+Name=QtCreator
+Comment=QtCreator
+NoDsiplay=true
+Exec=(Add Home Path)/qtc_source/qt-creator-build/bin/qtcreator
+Icon=(Add Home Path)/Qt/5.6/gcc_64/doc/global/template/images/Qt-logo.png
+Name[en_US]=Qt-Creator
+```
 ## Step 3 - Update build file.
 Update these [two line](https://github.com/Levi-Armstrong/ros_qtc_plugins/blob/master/project_manager/ros_project_manager.pro#L1-L2) with the correct paths located where the Qt Creator repository was cloned.
 
