@@ -27,9 +27,9 @@ cd qtermwidget-build
 cmake ../qtermwidget
 make -j6
 sudo touch /etc/mylibs.conf
-sudo echo /usr/local/lib >> /etc/mylibs.conf
-sudo echo /usr/local/lib/x86_64-linux-gnu >> /etc/mylibs.conf
-sudo echo include /etc/mylibs.conf >> /etc/ld.so.conf
+echo /usr/local/lib | sudo tee -a /etc/mylibs.conf
+echo /usr/local/lib/x86_64-linux-gnu | sudo tee -a /etc/mylibs.conf
+echo include /etc/mylibs.conf | sudo tee -a /etc/ld.so.conf
 sudo ldconfig
 ```
 
