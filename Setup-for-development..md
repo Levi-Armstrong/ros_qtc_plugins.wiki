@@ -11,9 +11,9 @@ sudo gedit /usr/lib/x86_64-linux-gnu/qt-default/qtchooser/default.conf
 
 ### 2.1 - Setup for users  
 
-  1. Save this [file](https://raw.githubusercontent.com/Levi-Armstrong/ros_qtc_plugins/master/setup-usr.sh) in the location where everything should be loaded. Note: To save file, in browser go to File>Save page as...
+  1. Save this [file](https://raw.githubusercontent.com/Levi-Armstrong/ros_qtc_plugins/master/setup.sh) in the location where everything should be loaded. Note: To save file, in browser go to File>Save page as...
   2. Next in a terminal, navigate to where the file was saved and execute the command below.  
-     `$ bash setup-usr.sh`
+     `$ bash setup.sh -u`
 
   Note: This process can be repeated to get the latest updates.
 
@@ -22,9 +22,11 @@ sudo gedit /usr/lib/x86_64-linux-gnu/qt-default/qtchooser/default.conf
   1. Clone your fork of the repository. Make sure to use the --recursive flag to get all submodules.
      `$ git clone --recursive -b master https://github.com/<user name>/ros_qtc_plugins.git
   2. Next in a terminal, navigate into the repository directory and execute the command below.  
-     `$ bash setup-dev.sh`
+     `$ bash setup.sh -d`
 
  Note: Instruction 2 can can be repeated to get the latest updates for Qt Creator source. The developer must manually update there fork to get the latest version of ros_qtc_plugins.
 
 ## Step 3 - Testing Plugin.
-Now you should be able to navigate to the source build of Qt Creator and launch the development version. To verify that the plugin exist, goto File>New File or Project>Projects>Import Project>Import ROS Workspace. If the Import ROS Workspace is present then everything built correctly and is ready for development and testing.
+   1. Execute the command below or launch using the desktop launcher.  
+      `$ qtcreator-ros`
+   2. To verify that the plugin exist, goto File>New File or Project>Projects>Import Project>Import ROS Workspace. If the Import ROS Workspace is present then everything built correctly and is ready for development and testing.
