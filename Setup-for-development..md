@@ -20,7 +20,7 @@ sudo gedit /usr/lib/x86_64-linux-gnu/qt-default/qtchooser/default.conf
 ### 2.2 - Setup for developers  
 
   1. Clone your fork of the repository. Make sure to use the --recursive flag to get all submodules.
-     `$ git clone --recursive -b master https://github.com/<user name>/ros_qtc_plugins.git
+     `$ git clone --recursive -b master https://github.com/<user name>/ros_qtc_plugins.git`
   2. Next in a terminal, navigate into the repository directory and execute the command below.  
      `$ bash setup.sh -d`
 
