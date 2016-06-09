@@ -28,5 +28,5 @@ sudo gedit /usr/lib/x86_64-linux-gnu/qt-default/qtchooser/default.conf
 
 ## Step 3 - Testing Plugin.
    1. Execute the command below or launch using the desktop launcher.  
-      `$ qtcreator-ros`
+      `$ qtcreator`
    2. To verify that the plugin exist, goto File>New File or Project>Projects>Import Project>Import ROS Workspace. If the Import ROS Workspace is present then everything built correctly and is ready for development and testing.
