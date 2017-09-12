@@ -17,14 +17,13 @@
    [1.9 Preventing Qt Creator form stepping into Boost, Eigen, etc.](#section1.9)  
    [1.10 Setup Clang Formatting](#section1.10)  
 
-<a name="section1.1"/>
-## 1.1 Install Dependencies "_Important Don't Skip_"
-<a name="section1.1.1"/>
-### 1.1.1 Install latest stable version of Qt Creator
+## 1.1 Install Dependencies "_Important Don't Skip_"<a name="section1.1"/>
+
+### 1.1.1 Install latest stable version of Qt Creator<a name="section1.1.1"/>
+
 Goto this [link](http://www.qt.io/download/) and follow the instruction.
 
-<a name="section1.1.2"/>
-### 1.1.2 Install latest version of Qt Creator
+### 1.1.2 Install latest version of Qt Creator<a name="section1.1.2"/>
 If you would like to have a dark theme you will need version 3.3.1 or higher and the process bellow explains how to get the latest version to date. The same process should work for later versions.
    1. First uninstall Qt Creator if it has been installed from apt-get
       * `sudo apt-get remove --purge qtcreator`
@@ -44,26 +43,22 @@ If you would like to have a dark theme you will need version 3.3.1 or higher and
    9. Now add it to your local bin directory so you can launch qtcreator from the command line:
       * `sudo ln -s /home/username/qtcreator-3.4.1/bin/qtcreator /usr/local/bin/qtcreator`
 
-<a name="section1.1.3"/>
-### 1.1.3 Setup Ubuntu to allow debugging/ptrace
+### 1.1.3 Setup Ubuntu to allow debugging/ptrace<a name="section1.1.3"/>
    1. Open file:
       * `sudo gedit /etc/rc.local`
    2. Add this line before the exit 0 line:
       * `echo 0 | tee /proc/sys/kernel/yama/ptrace_scope`
    3. Reboot computer
 
-<a name="section1.2"/>
-## 1.2 Setting Theme's and Scheme's
+## 1.2 Setting Theme's and Scheme's<a name="section1.2"/>
 
-<a name="section1.2.1"/>
-### 1.2.1 Qt Creator Theme
+### 1.2.1 Qt Creator Theme<a name="section1.2.1"/>
 If version 3.3.1 or higher was installed you are able to set the theme to dark following the steps bellow.
    1. Open Qt Creator
    2. Goto: <kbd>Tools</kbd> > <kbd>Options</kbd> > <kbd>Environment</kbd> > <kbd>General</kbd>
    3. There should be a setting for Theme in the "User Interface" group containing a drop down box with two options "default or dark".
 
-<a name="section1.2.2"/>
-### 1.2.2 Syntax Color Schemes
+### 1.2.2 Syntax Color Schemes<a name="section1.2.2"/>
    1. Open Qt Creator
    2. Goto: <kbd>Tools</kbd> > <kbd>Options</kbd> > <kbd>Text Editor</kbd> > <kbd>Font & Colors</kbd>
    3. There is a drop down box in the "Color Scheme" group where you select different syntax color schemes.
@@ -71,8 +66,7 @@ If version 3.3.1 or higher was installed you are able to set the theme to dark f
       * https://github.com/procedural/qtcreator-themes
       * https://github.com/alexpana/qt-creator-wombat-theme
 
-<a name="section1.3"/>
-## 1.3 Add ROS File Types
+## 1.3 Add ROS File Types<a name="section1.3"/>
 This allows Qt Creator to recognize file types like *.launch as xml for syntax highlighting and specifies that it needs to be included during the project import.
    1. Open Qt Creator
    2. Goto: <kbd>Tools</kbd> > <kbd>Options</kbd> > <kbd>Environment</kbd> > <kbd>MIME Types</kbd>
@@ -83,8 +77,7 @@ This allows Qt Creator to recognize file types like *.launch as xml for syntax h
 | application/xml | *.launch; *.xacro; *.urdf |
 | text/plain | *.srv; *.msg|
 
-<a name="section1.4"/>
-## 1.4 Add ROS Code Format
+## 1.4 Add ROS Code Format<a name="section1.4"/>
   1. Download this xml file.
      * Note: File has not been uploaded yet so for now create an xml file named ROS.xml and copy the code below in to the file and save it.
 ```
@@ -130,8 +123,7 @@ This allows Qt Creator to recognize file types like *.launch as xml for syntax h
   5. Goto: <kbd>Tools</kbd> > <kbd>Options</kbd> > <kbd>Qt Quick</kbd> > <kbd>Code Style</kbd> and repeat step 4.
   6. Also need to change indent size to 2 space: <kbd>Tools</kbd> > <kbd>Options</kbd> > <kbd>Text Editor</kbd> > <kbd>Behavior</kbd>
 
-<a name="section1.5"/>
-## 1.5 Import ROS Workspace
+## 1.5 Import ROS Workspace<a name="section1.5"/>
    1. Goto: <kbd>File</kbd> > <kbd>New File or Project...</kbd> > <kbd>Import Existing Project</kbd> > <kbd>Choose...</kbd>
    2. Enter a Project Name and <kbd>Browse...</kbd> to the ROS project workspace then select <kbd>Next ></kbd>
    3. If everything was setup correctly in section 1, all necessary folder and files should be selected for import.
@@ -142,8 +134,7 @@ This allows Qt Creator to recognize file types like *.launch as xml for syntax h
    7. Select <kbd>Finished</kbd>
    8. If the **"Project Browser"** is not visible press: <kbd>Alt</kbd>+<kbd>0</kbd>
 
-<a name="section1.6"/>
-## 1.6 Setup Build Settings for Catkin Workspace
+## 1.6 Setup Build Settings for Catkin Workspace<a name="section1.6"/>
    1. First open the project, then navigate to the <kbd>Projects</kbd> > <kbd>Build Settings</kbd>
    2. Remove existing **"Build Steps"**.
    3. Add a custom build step <kbd>Add Build Step</kbd> > <kbd>Custom Process Step</kbd> as shown below.
@@ -156,18 +147,15 @@ This allows Qt Creator to recognize file types like *.launch as xml for syntax h
       * Arguments: -rf ./devel ./build
       * Working directory: %{buildDir}
 
-<a name="section1.7"/>
-## 1.7 Setup Run Settings for Catkin Workspace
+## 1.7 Setup Run Settings for Catkin Workspace<a name="section1.7"/>
    1. First open the project, then navigate to the <kbd>Projects</kbd> > <kbd>Run Settings</kbd>
    2. Add a **"Run Configuration"** by selecting the <kbd>Add</kbd> > <kbd>Custom Executable</kbd>
    3. Next select the <kbd>Browse...</kbd> associated with the executable field and browse to the executable  you wish to debug in the workspace *devel* directory.
    4. Now everything should be setup and ready to begin debugging.
 
-<a name="section1.8"/>
-## 1.8 Debug Catkin Workspace
+## 1.8 Debug Catkin Workspace<a name="section1.8"/>
 
-<a name="section1.8.1"/>
-### 1.8.1 Debug a single file
+### 1.8.1 Debug a single file<a name="section1.8.1"/>
    1. Open a terminal and start a *roscore*
    2. Open another terminal and browse to the catkin workspace and source directory.
    3. Next open qt creator from this terminal using the command below and open project.
@@ -178,8 +166,7 @@ This allows Qt Creator to recognize file types like *.launch as xml for syntax h
       * Note: If using launch file it will kill the currently running executable generated from step 4 and start a new executable.
    7. Now depending on where the break points were placed qt should be stopped at a break point.
 
-<a name="section1.8.2"/>
-### 1.8.2 Attach to a running process (Default when working with ROS)
+### 1.8.2 Attach to a running process (Default when working with ROS)<a name="section1.8.2"/>
    1. Open a terminal and browse to the catkin workspace and source directory.
    2. Next open qt creator from this terminal using the command below and open project.
       * Command: $ qtcreator &
@@ -190,8 +177,7 @@ This allows Qt Creator to recognize file types like *.launch as xml for syntax h
    7. Now depending on where the breakpoints were placed in qt, it should be stopped at a break point when it reaches one.
       * Note: Sometime it will be paused at a ros::spin, so check after it has attached and if it is passed and not at a inserted breakpoint click the continue button in the debugger.
 
-<a name="section1.9"/>
-## 1.9 Preventing Qt Creator form stepping into Boost, Eigen, etc.
+## 1.9 Preventing Qt Creator form stepping into Boost, Eigen, etc.<a name="section1.9"/>
 
    1. First clone this repository https://github.com/Levi-Armstrong/gdb-7.7.1.git 
    2. Follow the instruction in the README file
@@ -220,8 +206,7 @@ This allows Qt Creator to recognize file types like *.launch as xml for syntax h
    4. Now when you are stepping through your code it should not step into Boost or Eigen. You can also add additional directories following the same process.
    5. Also if you would like to skip a particular function refer to the GDB documentation for instruction. It is something along the lines of `skip function function_name`.
 
-<a name="section1.10"/>
-## 1.10 Setup Clang Formatting
+## 1.10 Setup Clang Formatting<a name="section1.10"/>
    1. Install Clang `sudo apt-get install clang-format-3.6`
    2. Goto:<kbd>Tools</kbd> > <kbd>Options</kbd> > <kbd>Environment</kbd> > <kbd>External Tools</kbd>
    3. Select: <kbd>Add</kbd> > <kbd>Add Tool</kbd>
